@@ -5,4 +5,4 @@ O Agregador - notícias pelo Telegram e no site, apenas o que realmente importa.
 
 Back-end: Java (Spring Boot)
 Front-end: Angular
-Banco de dados: MongoDB & PostgreSQL
+Banco de dados: MongoDB & PostgreSQL, Redis
